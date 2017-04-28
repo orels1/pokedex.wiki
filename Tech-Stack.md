@@ -5,6 +5,8 @@
 * Fetch-polyfill
 * React-router
 * Decorators
+* Sass
+* CSS-Modules
 
 ## Backend
 
@@ -12,3 +14,8 @@
 * Express
 * async/await
 * Bluebird promises
+
+## Dev/build tools
+
+* Webpack
+* Nodemon
